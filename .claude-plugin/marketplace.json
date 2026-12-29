@@ -1,0 +1,14 @@
+{
+  "name": "total-brains",
+  "description": "Agentes de Total Brains para trabajar mejor con Claude, en español.",
+  "owner": {
+    "name": "Total Brains"
+  },
+  "plugins": [
+    {
+      "name": "total-brains",
+      "source": "./plugins/total-brains",
+      "description": "Te guía paso a paso para ejecutar y automatizar las tareas repetitivas de tu trabajo con Claude."
+    }
+  ]
+}

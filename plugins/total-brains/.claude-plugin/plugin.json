@@ -1,0 +1,13 @@
+{
+  "name": "total-brains",
+  "displayName": "Total Brains",
+  "version": "0.7.20",
+  "description": "Agente de Total Brains: te guía paso a paso para ejecutar y automatizar las tareas repetitivas de tu trabajo con Claude, con el método del curso. Empieza escribiendo /total-brains-agente-tareas-profesionales.",
+  "author": {
+    "name": "Total Brains",
+    "url": "https://totalbrains.app"
+  },
+  "homepage": "https://totalbrains.app/curso-claude",
+  "license": "LicenseRef-Proprietary",
+  "keywords": ["productividad", "automatización", "skills", "cowork", "español"]
+}
