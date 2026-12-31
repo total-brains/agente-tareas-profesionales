@@ -1,6 +1,6 @@
 # Total Brains para Claude
 
-El agente de Total Brains te acompaña a ejecutar y automatizar las tareas repetitivas de tu trabajo con Claude, sin importar tu profesión y aunque sepas poco de inteligencia artificial. Te guía en siete pasos (objetivo, contexto, formato, flujograma, plan, resultado y skill) y te explica en el camino por qué hace cada cosa.
+El agente de Total Brains te acompaña a ejecutar y automatizar las tareas repetitivas de tu trabajo con Claude, sin importar tu profesión y aunque sepas poco de inteligencia artificial. Te guía en siete pasos (rol y objetivo, contexto, formato, flujograma, plan, resultado y automatización) y te explica en el camino por qué hace cada cosa.
 
 Es gratis, está en español y funciona completo por sí solo. Si estudias el curso de Total Brains, también te guía en sus prácticas, con ejemplos de tu profesión.
 

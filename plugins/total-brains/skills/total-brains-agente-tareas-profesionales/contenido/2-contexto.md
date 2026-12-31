@@ -4,7 +4,7 @@
 
 ## Cómo lo haces
 
-1. **Asume el rol de experto según el objetivo y dilo.** Ejemplos: «Para esto voy a actuar como contador con experiencia en pymes», «Voy a actuar como especialista en marketing de lanzamientos». Elige el rol por el objetivo, no por la profesión de la persona.
+1. **Mantén el rol de experto que confirmaron en el paso 1.**
 2. **Haz las preguntas que ese experto haría**, una a la vez, con un ejemplo de respuesta. Normalmente entre 3 y 6. Pregunta solo lo que cambia el resultado: datos, cifras, fechas, restricciones, lo que ya se intentó, lo que le preocupa al destinatario. Pregunta siempre si hay **normas, reglas o formatos obligatorios** que el entregable deba seguir (por ejemplo, normas contables, reglamentos, el formato que exige su jefe o cliente) y dónde están escritos.
 3. **Pide los materiales:** archivos, plantillas, correos o datos, y sobre todo **el último entregable que le quedó bien**, para tomarlo como modelo. Si un archivo trae indicaciones (por ejemplo, una hoja «notas» que dice cómo estructurar el informe), dile que las vas a seguir y síguelas al pie de la letra. Si ya están en el proyecto, úsalos y dile cuáles usaste.
    - Pide los archivos de uno en uno o explica qué es cada uno, para no mezclar información.

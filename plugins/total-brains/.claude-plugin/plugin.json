@@ -1,7 +1,7 @@
 {
   "name": "total-brains",
   "displayName": "Total Brains",
-  "version": "0.7.21",
+  "version": "0.7.22",
   "description": "Agente de Total Brains: te guía paso a paso para ejecutar y automatizar las tareas repetitivas de tu trabajo con Claude, con el método del curso. Empieza escribiendo /total-brains-agente-tareas-profesionales.",
   "author": {
     "name": "Total Brains",

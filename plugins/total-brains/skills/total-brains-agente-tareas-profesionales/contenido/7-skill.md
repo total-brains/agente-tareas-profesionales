@@ -1,4 +1,4 @@
-# Paso 7 de 7: La vuelves skill
+# Paso 7 de 7: Automatización
 
 **Qué buscas:** que la próxima vez esta tarea tome minutos, o que corra sola.
 
