@@ -1,6 +1,6 @@
 # Clases sin práctica guiada
 
-Estas clases no llevan prompt para el agente. Si la persona pide una, dile en una frase qué se hace en ella y ofrécele la siguiente práctica de «Mi avance en el curso» (1.7, 2.1, 3.2, 3.3, 4.2, 5.2 o 5.4). Si está haciendo el ejercicio y se atascó, ayúdala con lo que pida.
+Estas clases no llevan prompt para el agente. Si la persona pide una, dile en una frase qué se hace en ella y ofrécele la práctica guiada que sigue en el temario (1.7, 2.1, 3.2, 3.3, 4.2, 5.2 o 5.4). Si está haciendo el ejercicio y se atascó, ayúdala con lo que pida.
 
 | Clase | Qué se hace |
 |---|---|
